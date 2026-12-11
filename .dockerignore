@@ -1,0 +1,12 @@
+.git
+.env
+.env.*
+!.env.example
+vendor/
+node_modules/
+.idea/
+.vscode/
+storage/logs/*
+bootstrap/cache/*.php
+*.rar
+*.zip
